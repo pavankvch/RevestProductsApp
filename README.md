@@ -1,6 +1,26 @@
-# KMP Product Catalog
+# KMP Product App
 
 A Kotlin Multiplatform application built using **Clean Architecture** and **Compose Multiplatform**, sharing business logic and UI across Android and iOS.
+
+
+## Screenshots
+
+<table>
+  <tr>
+    <th align="center">Android</th>
+    <th align="center">iOS</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/91c0c25d-5b60-4fd7-94cb-255fc9450147" width="320"/>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/eab99772-4863-48bc-8862-b287f89bb3d8" width="320"/>
+    </td>
+  </tr>
+</table>
+
+
 
 The application consumes the DummyJSON API to display a list of products, search products, filter by category, and view product details.
 
