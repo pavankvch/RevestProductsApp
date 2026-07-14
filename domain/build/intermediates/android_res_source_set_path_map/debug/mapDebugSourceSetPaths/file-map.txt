@@ -1,0 +1,8 @@
+com.revest.productsapp.domain-pngs-0 D:\AndroidStudioProjects\RevestProductsApp\domain\build\generated\res\pngs\debug
+com.revest.productsapp.domain-updated_navigation_xml-1 D:\AndroidStudioProjects\RevestProductsApp\domain\build\generated\updated_navigation_xml\debug
+com.revest.productsapp.domain-mergeDebugResources-2 D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.revest.productsapp.domain-mergeDebugResources-3 D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.revest.productsapp.domain-debug-4 D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\merged_res\debug\mergeDebugResources
+com.revest.productsapp.domain-debug-5 D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\packaged_res\debug\packageDebugResources
+com.revest.productsapp.domain-debug-6 D:\AndroidStudioProjects\RevestProductsApp\domain\src\debug\res
+com.revest.productsapp.domain-main-7 D:\AndroidStudioProjects\RevestProductsApp\domain\src\main\res

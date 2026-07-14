@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml:2:13-83
+INJECTED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml:2:13-83
+	package
+		INJECTED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml
+	xmlns:android
+		ADDED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml:2:23-81
+uses-sdk
+INJECTED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml reason: use-sdk injection requested
+INJECTED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml
+INJECTED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml
+	android:targetSdkVersion
+		INJECTED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml
+	android:minSdkVersion
+		INJECTED from D:\AndroidStudioProjects\RevestProductsApp\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest8312073703773848382.xml
